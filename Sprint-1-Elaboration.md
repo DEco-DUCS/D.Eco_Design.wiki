@@ -19,7 +19,7 @@ Read About Trees | A *User* reads detailed information (species, paragraph about
 ![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Elaboration/ElaborationclassDG.png)
 ---
 ### Elaboration Architecture
-![Elaboration Architecture](https://github.com/DEco-DUCS/D.Eco_Design/tree/master/Sprint1/Elaboration/Elaboration%20Architecture.png)
+![Elaboration Architecture](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Elaboration/Elaboration%20Architecture.png)
 ### Sprint 1 Acceptance Plan
 #### Functionality Tested
   * View campus
