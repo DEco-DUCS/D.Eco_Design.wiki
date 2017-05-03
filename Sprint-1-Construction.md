@@ -3,7 +3,7 @@ Sprint 1 is designed to create a system that performs application's basic functi
 ---
 # **Requirements**
 ### Use Case Model
-![Use Case Model](https://github.com/falsabhan/D.Eco/blob/master/design/Sprint1ConstructionUCD.jpg)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/Sprint1ConstructionUCD.jpg)
 ### Actor Details
 Actor | Description
 --- | ---
