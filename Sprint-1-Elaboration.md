@@ -16,7 +16,7 @@ Take 21 Tree Tour | A *User* views trees on map and is able to see their current
 Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked during the 21 Tree Tour.
 # **Design**
 ### Elaboration Class Diagram
-![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/tree/master/Sprint1/Elaboration/ElaborationclassDG.png)
+![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Elaboration/ElaborationclassDG.png)
 ---
 ### Elaboration Architecture
 ![Elaboration Architecture](https://github.com/DEco-DUCS/D.Eco_Design/tree/master/Sprint1/Elaboration/Elaboration%20Architecture.png)
