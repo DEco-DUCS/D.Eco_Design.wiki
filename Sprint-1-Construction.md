@@ -31,5 +31,5 @@ For this sprint, the application will not be using data from any database or ser
 ![Data Design](url)
 
 ### Component and Deployment Design
-![Component and Deployment Design](https://github.com/falsabhan/D.Eco/blob/master/design/Component%26DeploymentDiagram.png)
+![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/Component%26DeploymentDiagram.png)
 
