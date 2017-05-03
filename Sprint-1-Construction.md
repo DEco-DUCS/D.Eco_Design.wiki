@@ -24,7 +24,7 @@ Read About Trees | A *User* reads detailed information (species, paragraph about
 
 ### User Interface
 ![User Interface Design](https://github.com/falsabhan/D.Eco/blob/master/design/UI%20Tree%20Tour.png)
-![User Interface Design](https://github.com/falsabhan/D.Eco/blob/master/design/UI%20Read%20Trees.png)
+![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/UI%20Read%20Trees.png)
 
 ### Data Design
 For this sprint, the application will not be using data from any database or server. Information required for the nodes will be hard-coded into the app. 
