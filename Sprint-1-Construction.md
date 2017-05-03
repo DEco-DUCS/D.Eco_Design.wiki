@@ -27,8 +27,7 @@ Read About Trees | A *User* reads detailed information (species, paragraph about
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/UI%20Read%20Trees.png)
 
 ### Data Design
-For this sprint, the application will not be using data from any database or server. Information required for the nodes will be hard-coded into the app. 
-![Data Design](url)
+![Data Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/DataDiagram.jpg)
 
 ### Component and Deployment Design
 ![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/Component%26DeploymentDiagram.png)
