@@ -3,7 +3,7 @@
 
 1. [System Inception](https://github.com/DEco-DUCS/D.Eco_Design/wiki/System-Inception)
 
-2. Sprint 1
+2. **Sprint 1**
   * [Sprint 1 Inception](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-1-Inception)
   * [Sprint 1 Elaboration](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-1-Elaboration)
   * [Sprint 1 Construction](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-1-Construction)
