@@ -23,7 +23,7 @@ Read About Trees | A *User* reads detailed information (species, paragraph about
 ![Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/ConstructionClassDiagram.jpg)
 
 ### User Interface
-![User Interface Design](https://github.com/falsabhan/D.Eco/blob/master/design/UI%20Tree%20Tour.png)
+![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/UI%20Tree%20Tour.png)
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/UI%20Read%20Trees.png)
 
 ### Data Design
