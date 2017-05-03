@@ -14,7 +14,7 @@ Use Case | Description
 View Campus | A *User* looks at the campus map, which displays the user's current GPS location and the option to take the 21 Tree Tour.
 Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked during the 21 Tree Tour.
 
-![Sequence Diagram](https://github.com/falsabhan/D.Eco/blob/master/design/Sprint1ConstructionSequence.jpg)
+![Sequence Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/Sprint1ConstructionSequence.jpg)
 
 ---
 # **Design**
