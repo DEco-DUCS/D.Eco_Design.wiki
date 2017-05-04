@@ -11,8 +11,8 @@ User | A User is a person who uses the app to take a tree tour on campus.
 ### Use Case Details
 Use Case | Description
 --- | ---
-View Campus | A *User* looks at the campus map, which displays the user's current GPS location and the option to take the 21 Tree Tour.
-Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked during the 21 Tree Tour.
+View Campus | A *User* looks at the campus map, which displays a satellite view or standard view of campus, with pins for each tree.
+Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked on the map.
 
 ![Sequence Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/Sprint1ConstructionSequence.jpg)
 
