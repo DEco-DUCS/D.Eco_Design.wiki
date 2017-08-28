@@ -59,11 +59,11 @@ Access Menu | 1 | 1 | Simple drop down with text tabs.
 Take 21 Tree Tour | 2 | 2 | Screen will be constructed by Drury's location and individual location from the data source.
 **Subscreen** | | | 
 Read About Trees | 1 | 1 | Simple text with some images on screen.
-Search Tree Species | 1 | 1 | Simple search bar that accesses data source.
-View Specific Trees on Campus | 2 | 2 | Filter specified tree request from search bar, and access data source.
+Search Tree Species | 2 | 2 | Simple search bar that accesses data source.
+View Specific Trees on Campus | 1 | 1 | Filter specified tree request from search bar, and access data source.
 **Subscreen** | | | 
-Manage Trees | 1 | 1 | Simple screen and access to the database.
-Screen Total | | 20 | Total object points for screen.
+Manage Trees | 1 | 3 | Simple screen and access to the database.
+Screen Total | | 10 | Total object points for screen.
 **3GL Modules** | | | 
 Map Modules | 5@10 | 50 | Module requiring scripting against a map API.
 GPS Tour | 5@10 | 50 | Module to find individual location with GPS.
