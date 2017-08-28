@@ -9,4 +9,4 @@
   * [Sprint 1 Construction](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-1-Construction)
 
 3. **Sprint 2**
-  * [Sprint 2 Inception](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-1-Inception)
+  * [Sprint 2 Inception](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-2)
