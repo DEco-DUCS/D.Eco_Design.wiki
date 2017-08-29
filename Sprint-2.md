@@ -52,7 +52,7 @@ Limited information on expected product | Walk-throughs with end users
 Limited time to finish product | Manage time efficiently
 ---
 
-## Effort Esitmate **CHANGE ALL VALUES**
+## Effort Estimate 
 **Screen/Report** | **Complexity** | **Obj Points** | **Notes** 
 ------------------|----------------|----------------|-------------------
 Access Menu | 1 | 1 | Simple drop down with text tabs.
@@ -72,7 +72,7 @@ Server Modules | 1@10 | 10 | Data server for all 4 Map Modules.
 Total Object Points | | 50 | Total object points for the project.
 ---
 
-## Effort Estimate Assumptions **CHANGE ALL VALUES**
+## Effort Estimate Assumptions
 
 + Productivity (PROD)
   * PROD estimate is very low (5)
