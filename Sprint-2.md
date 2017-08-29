@@ -65,11 +65,11 @@ View Specific Trees on Campus | 1 | 1 | Filter specified tree request from searc
 Manage Trees | 1 | 3 | Simple screen and access to the database.
 Screen Total | | 10 | Total object points for screen.
 **3GL Modules** | | | 
-Map Modules | 5@10 | 50 | Module requiring scripting against a map API.
-GPS Tour | 5@10 | 50 | Module to find individual location with GPS.
-Server Modules | 4@10 | 40 | Data server for all 4 Map Modules.
-3GL Total | | 140 | Total object points for 3GL Module.
-Total Object Points | | 160 | Total object points for the project.
+Map Modules | 1@10 | 10 | Module requiring scripting against a map API (only for tree tour for current sprint).
+GPS Tour | 1@10 | 10 | Module to find individual location with GPS.
+Server Modules | 1@10 | 10 | Data server for all 4 Map Modules.
+3GL Total | | 40 | Total object points for 3GL Module.
+Total Object Points | | 50 | Total object points for the project.
 ---
 
 ## Effort Estimate Assumptions **CHANGE ALL VALUES**
