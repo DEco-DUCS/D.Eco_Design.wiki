@@ -76,22 +76,21 @@ Total Object Points | | 50 | Total object points for the project.
 
 + Productivity (PROD)
   * PROD estimate is very low (5)
-  * PROD = 160 NOP / 32 person months
+  * PROD = 50 NOP / 10 person months
   * PM = 8hr x 1 week x 4 weeks
   * Justification: students
 + Some code reuse is anticipated so adjusted effort = NOP
-  * NOP = (160 Obj pts x (100-0.1)) / 100 = 159.8
+  * NOP = (50 Obj pts x (100-0.1)) / 100 = 49.95
 + Effort Estimate in person months (PM) (PM = 32)
-  * Effort(PM) = 159/5 = 31.8 person months
+  * Effort(PM) = 50/5 = 10 person months
 + Effort in Calendar Schedule
-  * Fisal @ 4 hours per week
-  * Kylie @ 4 hours per week
-  * Cory @ 4 hours per week
-  * Morgan @ 4 hours per week
-  * Cyler @ 4 hours per week
-  * Bijan @ 4 hours per week
-  * 192 hours (48x4) per month on the project
-  * 26.3 months - (159 hours/person month x 31.8 person months)/192 hours/month
+  * Fisal @ 12 hours per week
+  * Kylie @ 12 hours per week
+  * Cory @ 12 hours per week
+  * Morgan @ 12 hours per week
+  * Cyler @ 12 hours per week
+  * 240 hours (60x4) per month on the project
+  * 6.67 months - (160 hours/person month x 10 person months)/240 hours/month
 ----------------------------------------------------------------------------------
 
 ## Initial Architecture **CHANGE IMAGE**
