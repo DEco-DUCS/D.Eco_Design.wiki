@@ -90,7 +90,8 @@ Total Object Points | | 50 | Total object points for the project.
   * Morgan @ 12 hours per week
   * Cyler @ 12 hours per week
   * 240 hours (60x4) per month on the project
-  * 6.67 months - (160 hours/person month x 10 person months)/240 hours/month
+  * 2 months - (48 hours/PM x 10 PM)/240 hours/month
+     *((12 hours/week x 4 weeks/month) x (10 person months)) / (240 hours/month) 
 ----------------------------------------------------------------------------------
 
 ## Initial Architecture **CHANGE IMAGE**
