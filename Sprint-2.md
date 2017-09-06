@@ -94,6 +94,6 @@ Total Object Points | | 50 | Total object points for the project.
      *((12 hours/week x 4 weeks/month) x (10 person months)) / (240 hours/month) 
 ----------------------------------------------------------------------------------
 
-## Initial Architecture **CHANGE IMAGE**
+## Initial Architecture
 
 ![Initial Architecture](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/System%20Inception/intial_arch.png)
