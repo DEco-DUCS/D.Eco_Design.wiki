@@ -26,7 +26,7 @@ Manage Trees | A *D.Eco Admin* adds, deletes, or edits information about trees.
 --- | ---
 **Phone App technologies** | 
 IOS | Tutorial
-Android | none
+Android | Tutorial
 **Map Technologies** | 
 Google Maps | Tutorial
 OpenLayers | none 
