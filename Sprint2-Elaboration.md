@@ -22,7 +22,9 @@ Search Trees Species | A *User* uses a search bar to look for specific species o
 Manage Trees | A *D.Eco Admin* adds, deletes, or edits information about trees.
 ---
 ## Elaboration Class Diagram
+![Elaboration Class Diagram]()
 
 ## Elaboration Architecture
+![Elaboration Class Diagram]()
 
 ## Acceptance Plan
