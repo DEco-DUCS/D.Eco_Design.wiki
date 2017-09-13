@@ -25,7 +25,7 @@ Manage Trees | A *D.Eco Admin* adds, deletes, or edits information about trees.
 ![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/Sprint%202%20Elaboration.PNG)
 
 ## Elaboration Architecture
-![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/tree/master/Sprint2/Elaboration/Capture.png)
+![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/tree/master/Sprint2/Elaboration/Capture.PNG)
 
 
 ## Acceptance Plan
