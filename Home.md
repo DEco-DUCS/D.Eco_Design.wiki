@@ -13,3 +13,5 @@
   * [Sprint 2 Elaboration](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint2-Elaboration)
 
 [Duties for the week](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Work-for-9-4-9-10)
+
+[Php for database info->JSON encoded data](http://programmerguru.com/android-tutorial/how-to-sync-remote-mysql-db-to-sqlite-on-android/)
