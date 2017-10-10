@@ -23,4 +23,13 @@ View Specific Trees | A *User* clicks on annotation tree points to read more det
 ![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2Arch.png)
 
 
-## Acceptance Plan
+### Sprint 2 Acceptance Plan
+#### Functionality Tested
+  * View map
+  * View specific trees on campus
+After the completion of Sprint 2 the following functionality of the View Map and View Specific Trees on Campus Use Cases:
+  * View a map of the campus on a Google Map.
+  * Pull data from database.
+  * Display the 21 trees on the map as points of interest.
+  * Give a description for each POI on the map.
+  * The app will run on an Apple phone and Android phone.
