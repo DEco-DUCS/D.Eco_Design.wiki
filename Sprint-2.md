@@ -2,7 +2,7 @@
 ---
 # Requirements
 ## Use Case Model
-![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Transition/Use%20Case%20Diagram_%20D.Eco_2.JPG)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2UseCaseOriginal.png)
 ----
 ## Actor Details
 Actor | Description
@@ -16,9 +16,8 @@ Use Case | Description
 --- | ---
 Access Menu | A *User* can select which tour they want to take (tree, repurposed pieces, grass or building).
 Take 21 Tree Tour | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees. (Subcase of Access Menu)
-View Specific Trees on Campus | A *User* sees specific 
-Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked. (Subcase of Take 21 Tree Tour)
-Search Trees Species | A *User* uses a search bar to look for specific species on Drury’s campus. (Subcase of Take 21 Tree Tour)
+View/Read about Specific Trees on Campus | A *User* clicks on annotation point and sees a specific trees and it's details
+Search Specific Trees | A *User* uses a search bar to look for specific species on Drury’s campus. (Subcase of Take 21 Tree Tour)
 Manage Trees | A *D.Eco Admin* adds, deletes, or edits information about trees.
 ---
 ## Technology Plan
