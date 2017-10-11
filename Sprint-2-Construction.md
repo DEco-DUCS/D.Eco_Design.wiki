@@ -11,7 +11,7 @@ Actor | Description
 User | A User is a person who uses the app to explore Drury’s trees.
 ---
 
-## Use Case Details
+## Use Case Details CHANGE
 Use Case | Description
 --- | ---
 View Map | A *User* sees tree points displayed on the map that represent trees on campus.
@@ -22,7 +22,7 @@ View Specific Trees | A *User* clicks on annotation tree points to read more det
 ---
 # **Design**
 
-### Class Design Diagram
+### Class Design Diagram CHANGE
 ![Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/ConstructionClassDiagram.jpg)
 
 ### User Interface
