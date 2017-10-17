@@ -28,5 +28,7 @@ User | A User is a person who uses the app to explore Drury’s trees.
 ![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2Arch.png)
 
 ### Plan for Sprint 3
-  * 
+  * Splash Screen
+  * Assess Menu
+  * 21 Tree Tour
 
