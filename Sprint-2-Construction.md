@@ -32,7 +32,7 @@ View Specific Trees | A *User* clicks on annotation tree points to read more det
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/image002.png)
 
 ### Data Design
-![Data Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/DataDiagram.jpg)
+![Data Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2DataDiagram.png)
 
 ### Component and Deployment Design
 ![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2Arch.png)
