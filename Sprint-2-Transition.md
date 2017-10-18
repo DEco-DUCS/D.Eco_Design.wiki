@@ -26,5 +26,5 @@
   * 21 Tree Tour
 
 ### Sprint 3 Use Case Diagram
-![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2Arch.png)
+![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint3UseCase.png)
 
