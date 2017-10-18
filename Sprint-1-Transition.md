@@ -1,8 +1,8 @@
 # Use Case Model
-## Sprint 2 Requirements
+## Sprint 1 Requirements
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCaseOriginal.png)
 
-## Sprint 2 Completion
+## Sprint 1 Completion
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2UseCase.png)
 
 ----
@@ -25,6 +25,6 @@
   * Search Specific Trees
   * 21 Tree Tour
 
-## Sprint 3 Use Case Diagram
-![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint3UseCase.png)
+## Sprint 2 Use Case Diagram
+![Sprint 2 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint3UseCase.png)
 
