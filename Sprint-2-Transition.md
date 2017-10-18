@@ -6,9 +6,6 @@
 Sprint 2 Completion
 ## Use Case Model
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2UseCase.png)
-----
-
-![Sequence Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/Sprint1ConstructionSequence.jpg)
 
 ---
 # **Design**
