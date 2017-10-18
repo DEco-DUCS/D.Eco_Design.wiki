@@ -1,14 +1,9 @@
 ---
 # Sprint 2 Requirements
 ## Use Case Model
-![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2UseCase.png)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCaseOriginal.png)
 ----
-## Sprint 2 Actor Details Requirements
-Actor | Description
---- | ---
-User | A User is a person who uses the app to explore Drury’s trees.
----
-# Sprint 2 Completion
+Sprint 2 Completion
 ## Use Case Model
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2UseCase.png)
 ----
