@@ -24,3 +24,15 @@ Access Menu | A *User* uses an access menu bar to select 21 tree tour, building 
 
 ## Elaboration Architecture
 ![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/Sprint2Arch.png)
+
+### Sprint 3 Acceptance Plan
+#### Functionality Tested
+  * View campus
+  * Take 21 Tree Tour (probably only 3 or so trees not 21 yet)
+After the completion of Sprint 3 the following functionality of the Splash Screen, Access Menu and Take 21 Tree Tour Use Cases:
+  * Have a load screen that is shown until the app is fully loaded.
+  * Have an access menu button that provides a drop-down menu with options to other pages like the 21 tree tour, the buildings on campus, and the location of the refurbished pieces.
+  * View a map of the campus on a Google Map (Android) / MapKit (iOS)
+  * Display the 21 trees on the map as points of interest.
+  * Give a description for each POI on the map.
+  * Have a "tour" (path) that runs through all 21 trees.
