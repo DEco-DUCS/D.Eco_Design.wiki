@@ -27,8 +27,10 @@ Access Menu | A *User* uses an access menu bar to select 21 tree tour, building 
 
 ### Sprint 3 Acceptance Plan
 #### Functionality Tested
-  * View campus
-  * Take 21 Tree Tour (probably only 3 or so trees not 21 yet)
+  * Splash Screen
+  * Access Menu
+  * 21 Tree Tour
+
 After the completion of Sprint 3 the following functionality of the Splash Screen, Access Menu and Take 21 Tree Tour Use Cases:
   * Have a load screen that is shown until the app is fully loaded.
   * Have an access menu button that provides a drop-down menu with options to other pages like the 21 tree tour, the buildings on campus, and the location of the refurbished pieces.
