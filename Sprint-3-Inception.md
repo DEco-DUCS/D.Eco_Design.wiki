@@ -48,10 +48,6 @@ Limited time to finish product | Manage time efficiently
 ## Effort Estimate 
 **Screen/Report** | **Complexity** | **Obj Points** | **Notes** 
 ------------------|----------------|----------------|-------------------
-Splash Screen | The screen the *User* sees while the application is loading in the background.
-View Map | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees. 
-View/Read about Specific Trees | A *User* clicks on annotation point and sees a specific trees and it's details
-Access Menu | A *User* uses an access menu bar to select 21 tree tour, building tour, or refurbished pieces tour.
 
 Splash Screen | 1 | 1 | Simple load screen
 View Map | 0 | 0 | Map with annotation points is done.
@@ -66,7 +62,7 @@ Server Modules | 1@10 | 10 | Data server for all 4 Map Modules.
 Total Object Points | | 40 | Total object points for the project.
 ---
 
-## Effort Estimate Assumptions
+## Effort Estimate Assumptions EDIT
 
 + Productivity (PROD)
   * PROD estimate is very low (5)
@@ -90,4 +86,4 @@ Total Object Points | | 40 | Total object points for the project.
 
 ## Initial Architecture
 
-![Initial Architecture](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/System%20Inception/intial_arch.png)
+![Initial Architecture](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2Arch.png)
