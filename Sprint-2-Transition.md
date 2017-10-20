@@ -3,7 +3,7 @@
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCaseOriginal.png)
 
 ## Sprint 2 Completion
-![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2UseCase.png)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCase.png)
 
 ----
 
@@ -16,7 +16,7 @@
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/image002.png)
 
 ## Component and Deployment Design
-![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2Arch.png)
+![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2Arch.png)
 
 ----
 
