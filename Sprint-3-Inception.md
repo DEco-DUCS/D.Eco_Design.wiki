@@ -48,7 +48,6 @@ Limited time to finish product | Manage time efficiently
 ## Effort Estimate 
 **Screen/Report** | **Complexity** | **Obj Points** | **Notes** 
 ------------------|----------------|----------------|-------------------
-
 Splash Screen | 1 | 1 | Simple load screen
 View Map | 0 | 0 | Map with annotation points is done.
 View/Read Specific Trees | 0 | 0 | Text for annotation points connected to database is done.
