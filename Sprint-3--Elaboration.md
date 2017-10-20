@@ -20,7 +20,7 @@ Access Menu | A *User* uses an access menu bar to select 21 tree tour, building 
 ---
 
 ## Elaboration Class Diagram
-![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/Sprint2ElaborationClassDiagram.png)
+![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Elaboration/Sprint3ElaborationClassDiagram.png)
 
 ## Elaboration Architecture
 ![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/Sprint2Arch.png)
