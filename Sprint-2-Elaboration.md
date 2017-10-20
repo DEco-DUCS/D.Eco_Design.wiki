@@ -2,7 +2,7 @@
 ---
 # Requirements
 ## Use Case Model
-![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2UseCase.png)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCase.png)
 ----
 ## Actor Details
 Actor | Description
@@ -17,10 +17,10 @@ View Map | A *User* sees tree points displayed on the map that represent trees o
 View Specific Trees | A *User* clicks on annotation tree points to read more details about a specific tree.
 ---
 ## Elaboration Class Diagram
-![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2ElaborationClassDiagram.png)
+![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/Sprint2ElaborationClassDiagram.png)
 
 ## Elaboration Architecture
-![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/VisualParadigm/JPG/Sprint2Arch.png)
+![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/Sprint2Arch.png)
 
 
 ### Sprint 2 Acceptance Plan
