@@ -27,6 +27,7 @@ View Specific Trees | A *User* clicks on annotation tree points to read more det
 #### Functionality Tested
   * View map
   * View specific trees on campus
+
 After the completion of Sprint 2 the following functionality of the View Map and View Specific Trees on Campus Use Cases:
   * View a map of the campus on a Google Map.
   * Pull data from database.
