@@ -58,20 +58,20 @@ Screen Total | | 4 | Total object points for screen.
 **3GL Modules** | | | 
 Server Modules | 1@10 | 10 | Data server for all 4 Map Modules.
 3GL Total | | 10 | Total object points for 3GL Module.
-Total Object Points | | 40 | Total object points for the project.
+Total Object Points | | 14 | Total object points for the project.
 ---
 
 ## Effort Estimate Assumptions EDIT
 
 + Productivity (PROD)
   * PROD estimate is very low (5)
-  * PROD = 50 NOP / 10 person months
+  * PROD = 14 NOP / 2.8 person months
   * PM = 8hr x 1 week x 4 weeks
   * Justification: students
 + Some code reuse is anticipated so adjusted effort = NOP
-  * NOP = (50 Obj pts x (100-0.1)) / 100 = 49.95
+  * NOP = (14 Obj pts x (100-0.1)) / 100 = 13.986
 + Effort Estimate in person months (PM) (PM = 32)
-  * Effort(PM) = 50/5 = 10 person months
+  * Effort(PM) = 14/5 = 2.8 person months
 + Effort in Calendar Schedule
   * Fisal @ 12 hours per week
   * Kylie @ 12 hours per week
@@ -79,8 +79,8 @@ Total Object Points | | 40 | Total object points for the project.
   * Morgan @ 12 hours per week
   * Cyler @ 12 hours per week
   * 240 hours (60x4) per month on the project
-  * 2 months - (48 hours/PM x 10 PM)/240 hours/month
-     *((12 hours/week x 4 weeks/month) x (10 person months)) / (240 hours/month) 
+  * 0.56 months - (48 hours/PM x 10 PM)/240 hours/month
+     *((12 hours/week x 4 weeks/month) x (2.8 person months)) / (240 hours/month) 
 ----------------------------------------------------------------------------------
 
 ## Initial Architecture
