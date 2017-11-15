@@ -11,7 +11,7 @@ Actor | Description
 User | A User is a person who uses the app to explore Drury’s trees.
 ---
 
-## Use Case Details CHANGE
+## Use Case Details
 Use Case | Description
 --- | ---
 View Map | A *User* sees tree points displayed on the map that represent trees on campus.
