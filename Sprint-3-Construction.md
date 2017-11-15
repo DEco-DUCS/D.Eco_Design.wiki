@@ -5,19 +5,20 @@ Sprint 2 is designed to create a system that performs application's basic functi
 ## Use Case Model
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Inception/Sprint3UseCase.png)
 ----
+
 ## Actor Details
 Actor | Description
 --- | ---
-User | A User is a person who uses the app to explore Drury’s trees.
+User | A User is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
 ---
 
-## Use Case Details CHANGE
+## Use Case Details
 Use Case | Description
 --- | ---
-View Map | A *User* sees tree points displayed on the map that represent trees on campus.
-View Specific Trees | A *User* clicks on annotation tree points to read more details about a specific tree.
----
-![Sequence Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/Sprint1ConstructionSequence.jpg)
+Splash Screen | The screen the *User* sees while the application is loading in the background.
+View Map | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees. 
+View/Read about Specific Trees | A *User* clicks on annotation point and sees a specific trees and it's details
+Access Menu | A *User* uses an access menu bar to select 21 tree tour, building tour, or refurbished pieces tour.
 
 ---
 # **Design**
