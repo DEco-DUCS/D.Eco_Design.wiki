@@ -17,7 +17,7 @@
 **Sprint 3**
   * [Sprint 3 Inception](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-3-Inception)
   * [Sprint 3 Elaboration](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-3--Elaboration)
-  * [Sprint 3 Construction]()
+  * [Sprint 3 Construction](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-3-Construction)
   * [Sprint 3 Transition]()
 
 [Php for database info->JSON encoded data](http://programmerguru.com/android-tutorial/how-to-sync-remote-mysql-db-to-sqlite-on-android/)
