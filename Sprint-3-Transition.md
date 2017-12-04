@@ -1,9 +1,13 @@
 Sprint 2 is designed to create a system that performs application's basic functionality. It focuses on getting the backend configured, pull the 21 trees from the database, and populate the map interface with annotation points.
 
 ---
-# Requirements
-## Use Case Model
+# Use Case Model
+## Sprint 2 Requirements
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Inception/Sprint3UseCase.png)
+
+## Sprint 2 Completion
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Inception/Sprint3UseCase.png)
+
 ----
 
 ## Actor Details
