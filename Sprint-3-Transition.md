@@ -10,12 +10,6 @@ Sprint 2 is designed to create a system that performs application's basic functi
 
 ----
 
-## Actor Details
-Actor | Description
---- | ---
-User | A User is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
----
-
 ## Use Case Details
 Use Case | Description
 --- | ---
