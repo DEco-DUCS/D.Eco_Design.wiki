@@ -10,20 +10,6 @@ Sprint 2 is designed to create a system that performs application's basic functi
 
 ----
 
-## Use Case Details
-Use Case | Description
---- | ---
-Splash Screen | The screen the *User* sees while the application is loading in the background.
-View Map | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees. 
-View/Read about Specific Trees | A *User* clicks on annotation point and sees a specific trees and it's details
-Access Menu | A *User* uses an access menu bar to select 21 tree tour, building tour, or refurbished pieces tour.
-
----
-# **Design**
-
-### Class Design Diagram CHANGE
-![Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/ConstructionClassDiagram.jpg)
-
 ### User Interface
 ## Android
 ### Splash Screen
