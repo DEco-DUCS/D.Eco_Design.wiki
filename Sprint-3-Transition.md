@@ -6,7 +6,7 @@ Sprint 2 is designed to create a system that performs application's basic functi
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Inception/Sprint3UseCase.png)
 
 ## Sprint 2 Completion
-![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Inception/Sprint3UseCase.png)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Transition/Sprint%203%20Use%20Case%20Completion.PNG)
 
 ----
 
