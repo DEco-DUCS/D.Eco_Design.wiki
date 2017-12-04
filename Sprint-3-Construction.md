@@ -28,13 +28,14 @@ Access Menu | A *User* uses an access menu bar to select 21 tree tour, building 
 
 ### User Interface
 ## Android
+### Splash Screen
+![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture6.png)
 ### Trees Map
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture1.png)
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture2.png)
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture3.png)
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture4.png)
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture5.png)
-![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture6.png)
 ### 21 Tree Tour
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture7.png)
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture8.png)
