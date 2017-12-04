@@ -33,7 +33,9 @@ Sprint 2 is designed to create a system that performs application's basic functi
 ![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2Arch.png)
 
 # Plan for Sprint 4
-![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint3UseCase.png)
+  * 
+  * 
+  * 
 
 ## Sprint 4 Use Case Diagram
 ![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint3UseCase.png)
