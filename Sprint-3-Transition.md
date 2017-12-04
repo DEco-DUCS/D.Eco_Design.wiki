@@ -30,7 +30,7 @@ Sprint 2 is designed to create a system that performs application's basic functi
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/image002.png)
 
 # Component and Deployment Design
-![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2Arch.png)
+![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Elaboration/Sprint%203%20Architecture.PNG)
 
 # Plan for Sprint 4
   * 
