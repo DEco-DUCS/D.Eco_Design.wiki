@@ -24,7 +24,7 @@ Access Menu | A *User* uses an access menu bar to select 21 tree tour, building 
 # **Design**
 
 ### Class Design Diagram CHANGE
-![Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/ConstructionClassDiagram.jpg)
+![Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Sprint%203%20Construction%20Class%20Diagram.png)
 
 ### User Interface
 ## Android
