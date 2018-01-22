@@ -7,7 +7,7 @@
 ## Actor Details
 Actor | Description
 --- | ---
-User | A User is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
+User | A User is a person who uses the app to explore Drury’s Trees.
 ---
 
 ## Use Case Details
