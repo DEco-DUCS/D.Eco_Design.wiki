@@ -44,4 +44,4 @@ Sprint 2 is designed to create a system that performs application's basic functi
  
 
 ## Sprint 4 Use Case Diagram
-![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Inception/Sprint4_UseCase.png)
+![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Inception/Sprint4UseCase.png)
