@@ -33,9 +33,15 @@ Sprint 2 is designed to create a system that performs application's basic functi
 ![Component and Deployment Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Elaboration/Sprint%203%20Architecture.PNG)
 
 # Plan for Sprint 4
-  * 
-  * 
-  * 
+  * 21 Tree Tour Annotation Points with name, species, description, and a photo for each individual tree
+  * Move Admin Page to AWS EC2 instance
+  * Menu
+  * if time allows:
+    * List view: 21 Trees List, Species List, Tree Memorial list
+    * Description view for individual tree from list view
+    * Single Tree Route from description view
+    * Create your own tour button on list view
+ 
 
 ## Sprint 4 Use Case Diagram
-![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint3UseCase.png)
+![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Inception/Sprint4_UseCase.png)
