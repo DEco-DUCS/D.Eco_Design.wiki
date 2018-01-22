@@ -36,7 +36,7 @@ Sprint 2 is designed to create a system that performs application's basic functi
   * 21 Tree Tour Annotation Points with name, species, description, and a photo for each individual tree
   * Move Admin Page to AWS EC2 instance
   * Menu
-  * if time allows:
+  * If time allows:
     * List view: 21 Trees List, Species List, Tree Memorial list
     * Description view for individual tree from list view
     * Single Tree Route from description view
