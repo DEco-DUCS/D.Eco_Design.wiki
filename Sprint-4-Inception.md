@@ -58,11 +58,19 @@ Limited time to finish product | Manage time efficiently
 **Screen/Report** | **Complexity** | **Obj Points** | **Notes** 
 ------------------|----------------|----------------|-------------------
 Splash Screen | 1 | 1 | Simple load screen
-View Map | 0 | 0 | Map with annotation points is done.
-View/Read Specific Trees | 0 | 0 | Text for annotation points connected to database is done.
+Main Map | 1 | 1 | Renders the 500 annotation points on a map
+Menu | 3 | 2 | Drop down menu to select other map views
 **Subscreen** | | | 
-Access Menu | 3 | 2 | Drop down button with options to tree tour or original campus map.
-Tree Tour | 3 | 1 | Path across all trees, connecting the closest trees to each other.
+21 Trees | 1 | 1 | Renders 21 Trees with annotation points and closest route from current location
+Description | 1 | 0 | Pulls information from database and displays on screen for specific annotation point
+Lists | 3 | 3 | Menu to select 3 different functionalities for displaying trees
+21 Trees | 1 | 2 | List of 21 Trees where the user can select a specific one to view
+Trees Species | 1 | 2 | List of different tree species on campus where the user can click on a specific one to view
+Tree Memorials | 1 | 2 | List of different trees that are memorials that a user can click on to view
+Specific Description | 1 | 1 | Like description, give information of a specific tree or species, including names, species, description, and a photo
+Single Route | 1 | 0 | A route from the user's current location to the specified tree is created
+Create Tour | 3 | 1 | The User can select multiple trees from the 21 Trees, Trees species, OR Tree Memorials to view
+Create Tour Route | 1 | 0 | The route for the specific trees is created starting from the user's current location
 Screen Total | | 4 | Total object points for screen.
 **3GL Modules** | | | 
 Server Modules | 1@10 | 10 | Data server for all 4 Map Modules.
