@@ -71,33 +71,32 @@ Specific Description | 1 | 1 | Like description, give information of a specific 
 Single Route | 1 | 0 | A route from the user's current location to the specified tree is created
 Create Tour | 3 | 1 | The User can select multiple trees from the 21 Trees, Trees species, OR Tree Memorials to view
 Create Tour Route | 1 | 0 | The route for the specific trees is created starting from the user's current location
-Screen Total | | 4 | Total object points for screen.
+Screen Total | | 16 | Total object points for screen.
 **3GL Modules** | | | 
-Server Modules | 1@10 | 10 | Data server for all 4 Map Modules.
+Server Modules | 2@10 | 20 | Amazon Web Services and MapKit/Google Maps
 3GL Total | | 10 | Total object points for 3GL Module.
-Total Object Points | | 14 | Total object points for the project.
+Total Object Points | | 26 | Total object points for the project.
 ---
 
-## Effort Estimate Assumptions EDIT
+## Effort Estimate Assumptions
 
 + Productivity (PROD)
   * PROD estimate is very low (5)
-  * PROD = 14 NOP / 2.8 person months
+  * PROD = 10 NOP / 2.5 person months
   * PM = 8hr x 1 week x 4 weeks
   * Justification: students
 + Some code reuse is anticipated so adjusted effort = NOP
-  * NOP = (14 Obj pts x (100-0.1)) / 100 = 13.986
+  * NOP = (10 Obj pts x (100-0.1)) / 100 = 9.99
 + Effort Estimate in person months (PM) (PM = 32)
-  * Effort(PM) = 14/5 = 2.8 person months
+  * Effort(PM) = 10/4 = 2.5 person months
 + Effort in Calendar Schedule
   * Fisal @ 12 hours per week
   * Kylie @ 12 hours per week
   * Cory @ 12 hours per week
   * Morgan @ 12 hours per week
-  * Cyler @ 12 hours per week
-  * 240 hours (60x4) per month on the project
-  * 0.56 months - (48 hours/PM x 10 PM)/240 hours/month
-     *((12 hours/week x 4 weeks/month) x (2.8 person months)) / (240 hours/month) 
+  * 192 hours (48x4) per month on the project
+  * 0.625 months - (48 hours/PM x 2.5 PM)/192 hours/month
+     *((12 hours/week x 4 weeks/month) x (2.5 person months)) / (192 hours/month) 
 ----------------------------------------------------------------------------------
 
 ## Initial Architecture
