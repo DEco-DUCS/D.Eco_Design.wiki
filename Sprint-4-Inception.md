@@ -50,7 +50,7 @@ Risk | Mitigation
 -----|-----------
 Dealing with different views for menu | Research and test
 Team member conflicting schedules | Plan meetings far in advance
-Breadth Depth Search for tour | Research and test
+Storing/Retrieving photos from database | Research and test
 Limited time to finish product | Manage time efficiently
 ---
 
