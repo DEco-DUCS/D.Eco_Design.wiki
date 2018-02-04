@@ -1,4 +1,4 @@
-*This system is designed to teach about the various trees, grass species, and re purposed pieces that are on the campus of Drury University. The model encompass the initial requirements, risk analysis, technology plan, and architecture for the system.*
+*Sprint 4's main purpose is to complete the description page for the trees, add unique tours for an individual user, and finalize the back-end structure. Deployment is the goal by the end of the sprint.*
 ---
 # Requirements
 ## Use Case Model
