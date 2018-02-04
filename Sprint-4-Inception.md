@@ -101,4 +101,4 @@ Total Object Points | | 26 | Total object points for the project.
 
 ## Initial Architecture
 
-![Initial Architecture](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2Arch.png)
+![Initial Architecture](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Elaboration/Sprint%203%20Architecture.PNG)
