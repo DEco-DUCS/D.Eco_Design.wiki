@@ -35,16 +35,16 @@ Create Tour Route | The shortest route on the map to view all selected trees.
 ## Elaboration Architecture
 ![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Elaboration/Sprint%203%20Architecture.PNG)
 
-### Sprint 3 Acceptance Plan
+### Sprint 4 Acceptance Plan
 #### Functionality Tested
-  * Splash Screen
-  * Access Menu
-  * 21 Tree Tour
+  * 
+  *
+  *
 
-After the completion of Sprint 3 the following functionality of the Splash Screen, Access Menu and Take 21 Tree Tour Use Cases:
-  * Have a load screen that is shown until the app is fully loaded.
-  * Have an access menu button that provides a drop-down menu with options to other pages like the 21 tree tour, the buildings on campus, and the location of the refurbished pieces.
-  * View a map of the campus on a Google Map (Android) / MapKit (iOS)
-  * Display the 21 trees on the map as points of interest.
-  * Give a description for each POI on the map.
-  * Have a "tour" (path) that runs through all 21 trees.
+After the completion of Sprint 4 the following functionality of _____________:
+  * 
+  * 
+  *
+  *
+  *
+  *
