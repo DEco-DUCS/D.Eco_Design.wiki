@@ -37,14 +37,18 @@ Create Tour Route | The shortest route on the map to view all selected trees.
 
 ### Sprint 4 Acceptance Plan
 #### Functionality Tested
-  * 
-  *
-  *
+  * Main Menu
+  * Admin Page with back-end data
+  * Description Page for 21 Trees (name, species, description, image)
+  * Lists - 21 Trees, Tree Species, and Memorial Trees
+  * Varying routes from list menu
 
-After the completion of Sprint 4 the following functionality of _____________:
-  * 
-  * 
-  *
-  *
-  *
-  *
+After the completion of Sprint 4 the following functionality of above will be completed:
+  * Menu to choose between the 21 Trees Tour or the list view for 21 tree, tree species, or memorial trees.
+  * A description page from the 21 Tree Tour annotation points that has the name, scientific name, description, and image for the specific tree.
+  * A list view that can switch between the list of 21 trees, tree species, or trees that are memorials.
+  * From the list view, a user can click on a specific item and see the description for that specific tree.
+  * From the list view, a user can create their own tour, selecting desired trees from one of the lists.
+  * From the create your own tour view, a route from the user's location is made.
+  * Data base structured with joining tables.
+  * A server folder to upload images into.
