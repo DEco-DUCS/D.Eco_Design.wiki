@@ -1,4 +1,4 @@
-# Welcome to the D.Eco wiki!
+# D.Eco Development Process
 
   * [System Inception](https://github.com/DEco-DUCS/D.Eco_Design/wiki/System-Inception)
 
