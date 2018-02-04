@@ -1,5 +1,3 @@
-*This system is designed to teach about the various trees, grass species, and re purposed pieces that are on the campus of Drury University. The model encompass the initial requirements, risk analysis, technology plan, and architecture for the system.*
----
 # Requirements
 ## Use Case Model
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCaseOriginal.png)
