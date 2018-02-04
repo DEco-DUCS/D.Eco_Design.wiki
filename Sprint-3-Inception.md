@@ -1,4 +1,4 @@
-*Sprint 3 focuses on .*
+*Sprint 3 focuses on the back-end structure, admin page, and getting the 500 tree tour and 21 tree tour working correctly and efficiently.*
 ---
 # Requirements
 ## Use Case Model
