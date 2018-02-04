@@ -1,5 +1,4 @@
-Sprint 2 is designed to create a system that performs application's basic functionality. It focuses on getting the backend configured, pull the 21 trees from the database, and populate the map interface with annotation points.
-
+*Sprint 3 focuses on the back-end structure, admin page, and getting the 500 tree tour and 21 tree tour working correctly and efficiently.*
 ---
 # Requirements
 ## Use Case Model
