@@ -1,4 +1,3 @@
----
 # Use Case Model
 ## Sprint 2 Requirements
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Inception/Sprint3UseCase.png)
