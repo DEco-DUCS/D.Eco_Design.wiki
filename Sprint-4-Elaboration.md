@@ -52,3 +52,4 @@ After the completion of Sprint 4 the following functionality of above will be co
   * From the create your own tour view, a route from the user's location is made.
   * Data base structured with joining tables.
   * A server folder to upload images into.
+  * Documentation ready for deployment and maintenance.
