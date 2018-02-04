@@ -1,5 +1,3 @@
-Sprint 2 is designed to create a system that performs application's basic functionality. It focuses on getting the backend configured, pull the 21 trees from the database, and populate the map interface with annotation points.
-
 ---
 # Use Case Model
 ## Sprint 2 Requirements
