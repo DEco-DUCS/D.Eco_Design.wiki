@@ -22,5 +22,3 @@
 
 **Sprint 4**
   * [Sprint 4 Inception](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-4-Inception)
-
-[Php for database info->JSON encoded data](http://programmerguru.com/android-tutorial/how-to-sync-remote-mysql-db-to-sqlite-on-android/)
