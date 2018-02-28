@@ -33,7 +33,7 @@ Create Tour Route | The shortest route on the map to view all selected trees.
 ![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Elaboration/Sprint%203%20Class%20Diagram%20Elaboration.PNG)
 
 ## Elaboration Architecture
-![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Elaboration/Sprint%203%20Architecture.PNG)
+![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Construction/Sprint4Architecture.png)
 
 ### Sprint 4 Acceptance Plan
 #### Functionality Tested
