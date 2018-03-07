@@ -15,9 +15,9 @@ User | A User is a person who uses the app to explore Drury’s buildings, grass
 Use Case | Description
 --- | ---
 Splash Screen | The screen the *User* sees while the application is loading in the background.
-View Map | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees. 
-View/Read about Specific Trees | A *User* clicks on annotation point and sees a specific trees and it's details
-Access Menu | A *User* uses an access menu bar to select 21 tree tour, building tour, or refurbished pieces tour.
+Main Map | A *User* views the 500+ trees on a map of the campus and is able to see their current location. 
+Menu | A *User* clicks on menu to navigate the the 21 tree tour.
+21 Tree Tour | A *User* uses
 
 ---
 # **Design**
