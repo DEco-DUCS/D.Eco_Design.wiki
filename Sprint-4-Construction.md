@@ -17,7 +17,7 @@ Use Case | Description
 Splash Screen | The screen the *User* sees while the application is loading in the background.
 Main Map | A *User* views the 500+ trees on a map of the campus and is able to see their current location. 
 Menu | A *User* clicks on menu to navigate the the 21 tree tour.
-21 Tree Tour | A *User* uses
+21 Tree Tour | A *User* can view specified 21 trees and take a tour from the *User's* current location
 
 ---
 # **Design**
