@@ -35,7 +35,6 @@ Description | A *User* can click on a 21 tree annotation point and read about in
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Construction/photos/Android3.png)
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Construction/photos/Android2.png)
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Construction/photos/Android6.png)
-![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture5.png)
 ### 21 Tree Tour
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture7.png)
 ![User Interface Design](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Picture8.png)
