@@ -24,3 +24,4 @@
   * [Sprint 4 Inception](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-4-Inception)
   * [Sprint 4 Elaboration](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-4-Elaboration)
   * [Sprint 4 Construction](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-4-Construction)
+  * [Sprint 4 Transition](https://github.com/DEco-DUCS/D.Eco_Design/wiki/Sprint-4-Transition)
