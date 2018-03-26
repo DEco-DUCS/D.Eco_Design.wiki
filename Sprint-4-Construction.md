@@ -9,16 +9,25 @@
 Actor | Description
 --- | ---
 User | A User is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
+Admin | An Admin is a person who can manage the database information.
 ---
 
 ## Use Case Details
 Use Case | Description
 --- | ---
-Splash Screen | The screen the *User* sees while the application is loading in the background.
-Main Map | A *User* views the 500+ trees on a map of the campus and is able to see their current location. 
-Menu | A *User* clicks on menu to navigate the the 21 tree tour.
-21 Tree Tour | A *User* can view specified 21 trees and take a tour from the *User's* current location.
-Description | A *User* can click on a 21 tree annotation point and read about information for that specific tree, including the name, description, and view an image.
+View Map | A *User* views the a map of Drury's campus with tree annotation points.
+500 Trees | 500+ tree functionality
+21 Trees | 21 tree functionality
+View 500 Trees | A *User* can view the map with 500+ annotation points for all the trees.
+View 12 Trees | A *User* can view the map with 21 specific trees documented on Drury's campus.
+Take Single Tree Route | A *User* can take the closest route from the *User's* current location to the specific tree annotation.
+Take 21 Tree Tour | A *User* can take the shortest route to all 21 trees given the *User's* current location.
+View Tree Description | A *User* can view the description page from a given annotation point, seeing the common name, scientific name, description, and an image for the tree.
+Manage Trees | An *Admin* can manipulate date in the database for the trees.
+Delete Tree | An *Admin* can all information for one tree.
+Edit Tree | An *Admin* can edit an field (common name, scientific name, description, image, 21 tree tour) for a given tree.
+Add Tree | An *Admin* can add an entirely new tree to the database with all given fields.
+Add Image | An *Admin* can add an optional image to a a tree from the edit or add tree page.
 
 ---
 # **Design**
