@@ -2,31 +2,32 @@
 ---
 # Requirements
 ## Use Case Model
-![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Inception/Sprint4UseCase.png)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Construction/Sprint4UseCase.png)
 ----
 
 ## Actor Details
 Actor | Description
 --- | ---
-Drury User | A Drury User is a person who uses the app to explore Drury’s Trees.
+User | A User is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
+Admin | An Admin is a person who can manage the database information.
 ---
 
 ## Use Case Details
 Use Case | Description
 --- | ---
-Splash Screen | The screen the *User* sees while the application is loading in the background.
-Main Map | A *Drury User* views a map with the 500 trees on campus.
-Menu | A *Drury User* clicks the Menu on the Main Map page that allows the *Drury User* to select the 21 Tree Tour or the different Lists.
-21 Trees | A *Drury User* views the 21 Trees on campus and can take a tour of the shortest route between trees based on their current location.
-Description | When one annotation from the 21 Tree Tour is clicked, a *Drury User* can read the common name, the scientific name, the description, and view a photo for the current tree.
-Lists | A list of options for different tours / descriptions: 21 trees, species, and memorials.
-21 Trees | The starting page for lists, the *Drury User* can see the list of all 21 tree names.
-Tree Species | The list of all the different species represented on campus.
-Tree Memorials | The list of all the trees that are memorials.
-Specific Description | The *Drury User* can read about one tree's / one species' description, including the common name, scientific name, species, description, and photo.
-Single Route | Find the route to the specific tree from the *Drury User's* current location
-Create Tour | The *Drury User* can create a unique tour for selected trees from 21 Trees, Tree Species, OR Tree memorial.
-Create Tour Route | The shortest route on the map to view all selected trees.
+View Map | A *User* views the a map of Drury's campus with tree annotation points.
+500 Trees | 500+ tree functionality
+21 Trees | 21 tree functionality
+View 500 Trees | A *User* can view the map with 500+ annotation points for all the trees.
+View 12 Trees | A *User* can view the map with 21 specific trees documented on Drury's campus.
+Take Single Tree Route | A *User* can take the closest route from the *User's* current location to the specific tree annotation.
+Take 21 Tree Tour | A *User* can take the shortest route to all 21 trees given the *User's* current location.
+View Tree Description | A *User* can view the description page from a given annotation point, seeing the common name, scientific name, description, and an image for the tree.
+Manage Trees | An *Admin* can manipulate date in the database for the trees.
+Delete Tree | An *Admin* can all information for one tree.
+Edit Tree | An *Admin* can edit an field (common name, scientific name, description, image, 21 tree tour) for a given tree.
+Add Tree | An *Admin* can add an entirely new tree to the database with all given fields.
+Add Image | An *Admin* can add an optional image to a a tree from the edit or add tree page.
 ---
 
 ## Elaboration Class Diagram
