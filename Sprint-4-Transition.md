@@ -7,6 +7,7 @@
 * Apple Users - work with Faisal 
   * Grant all needed apple permissions for development for individual's device
   * Use cable to directly download application onto device
+* Have user's fill out a review sheet to document their issues and suggestions
 
 ## Licensing
 * MIT License
