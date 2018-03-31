@@ -64,20 +64,23 @@ Limited time to finish product | Manage time efficiently
 ## Effort Estimate 
 **Screen/Report** | **Complexity** | **Obj Points** | **Notes** 
 ------------------|----------------|----------------|-------------------
-Splash Screen | 1 | 1 | Simple load screen
-Main Map | 1 | 1 | Renders the 500 annotation points on a map
-Menu | 3 | 2 | Drop down menu to select other map views
+View Map | 1 | 3 | Map of Drury's campus
+500 Trees | 1 | 0 | All tree functionality
+21 Trees | 1 | 0 | 21 tree functionality
+List View | 1 | 3 | List view of various tree filters
 **Subscreen** | | | 
-21 Trees | 1 | 1 | Renders 21 Trees with annotation points and closest route from current location
-Description | 1 | 0 | Pulls information from database and displays on screen for specific annotation point
-Lists | 3 | 3 | Menu to select 3 different functionalities for displaying trees
-21 Trees | 1 | 2 | List of 21 Trees where the user can select a specific one to view
-Trees Species | 1 | 2 | List of different tree species on campus where the user can click on a specific one to view
-Tree Memorials | 1 | 2 | List of different trees that are memorials that a user can click on to view
-Specific Description | 1 | 1 | Like description, give information of a specific tree or species, including names, species, description, and a photo
-Single Route | 1 | 0 | A route from the user's current location to the specified tree is created
-Create Tour | 3 | 1 | The User can select multiple trees from the 21 Trees, Trees species, OR Tree Memorials to view
-Create Tour Route | 1 | 0 | The route for the specific trees is created starting from the user's current location
+View 500 Trees | 1 | 1 | All tree annotation points
+Take Single Tree Tour | 1 | 0 | Calculated route from current location to single tree
+View Tree Description | 1 | 0 | Description page for single tree, including common name, scientific name, description, and image of tree
+View 21 Trees | 1 | 1 | 21 tree annotation points
+21 Tree Tour | 1 | 0 | Calculated shortest route from current location to all 21 trees
+Tree Species List | 1 | 2 | Filtered list of only tree species
+21 Trees List | 1 | 2 | Filtered list of only 21 tree names
+Memorial Trees List | 1 | 2 | Filtered list of trees that are memorial trees
+View Tree Description | 0 | 1 | Description page for single tree, including common name, scientific name, description, and image of tree
+Create Unique Tour | 2 | 1 | Select certain trees from the different lists, and take the shortest tour from your current location to all the trees selected
+Single Route | 0 | 0 | Route from current location to single selected tree
+
 Screen Total | | 16 | Total object points for screen.
 **3GL Modules** | | | 
 Server Modules | 2@10 | 20 | Amazon Web Services and MapKit/Google Maps
