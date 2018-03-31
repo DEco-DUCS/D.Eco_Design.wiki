@@ -7,18 +7,32 @@
 ## Actor Details
 Actor | Description
 --- | ---
-Drury User | A Drury User is a person who uses the app to explore Drury’s Trees.
+User | A User is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
+Admin | An Admin is a person who can manage the database information.
 ---
-
 ## Use Case Details
 Use Case | Description
 --- | ---
-
-
-
-
+View Map | A *User* views the a map of Drury's campus with tree annotation points.
+500 Trees | 500+ tree functionality
+21 Trees | 21 tree functionality
+View 500 Trees | A *User* can view the map with 500+ annotation points for all the trees.
+View 12 Trees | A *User* can view the map with 21 specific trees documented on Drury's campus.
+Take Single Tree Route | A *User* can take the closest route from the *User's* current location to the specific tree annotation.
+Take 21 Tree Tour | A *User* can take the shortest route to all 21 trees given the *User's* current location.
+View Tree Description | A *User* can view the description page from a given annotation point, seeing the common name, scientific name, description, and an image for the tree.
+Manage Trees | An *Admin* can manipulate date in the database for the trees.
+Delete Tree | An *Admin* can all information for one tree.
+Edit Tree | An *Admin* can edit an field (common name, scientific name, description, image, 21 tree tour) for a given tree.
+Add Tree | An *Admin* can add an entirely new tree to the database with all given fields.
+Add Image | An *Admin* can add an optional image to a a tree from the edit or add tree page.
 List View | A *Drury User* can view differently filtered lists of trees.
-Tree Species List | The 
+Tree Species List | The list view that allows the *Drury User* to click on any of the different species on campus and see the list of trees that exist.
+21 Tree Tour | The list view that shows only the 21 trees on the tour.
+Memorial Trees List | The list view that filters a list of the memorial trees on campus.
+View Tree Description | Any of the trees on the list view can show the description page for that unique tree.
+Create Unique Tour | From any list view, a *Drury User* can select certain trees to take a tour of.
+Single Route | From any list view, a *Drury User* can select one tree to go to.
 ---
 ## Technology Plan
 **Technology** | **Experience Rating**
