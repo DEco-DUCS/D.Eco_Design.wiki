@@ -2,7 +2,7 @@
 ---
 # Requirements
 ## Use Case Model
-![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Inception/Sprint4UseCaseOriginal.png)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Inception/Sprint4UseCaseOrignial.png)
 ----
 ## Actor Details
 Actor | Description
