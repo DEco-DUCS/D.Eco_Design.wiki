@@ -80,7 +80,6 @@ Memorial Trees List | 1 | 2 | Filtered list of trees that are memorial trees
 View Tree Description | 0 | 1 | Description page for single tree, including common name, scientific name, description, and image of tree
 Create Unique Tour | 2 | 1 | Select certain trees from the different lists, and take the shortest tour from your current location to all the trees selected
 Single Route | 0 | 0 | Route from current location to single selected tree
-
 Screen Total | | 16 | Total object points for screen.
 **3GL Modules** | | | 
 Server Modules | 2@10 | 20 | Amazon Web Services and MapKit/Google Maps
