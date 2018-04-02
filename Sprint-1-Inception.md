@@ -7,15 +7,14 @@
 ## Actor Details
 Actor | Description
 --- | ---
-Drury Visitor | A Drury Visitor is a person who uses the app to explore Drury’s buildings, grasses, and trees.
-D.Eco Admin | A D.Eco admin is a person who can manage (add, delete) tree information.
+Drury User | A Drury Visitor is a person who uses the app to explore Drury’s buildings, grasses, and trees.
 ---
 
 ## Use Case Details
 Use Case | Description
 --- | ---
-View Campus | A *User* looks at the campus map, which displays the user's current GPS location and the option to take the 21 Tree Tour.
-Take 21 Tree Tour | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees.
+View Map | A *User* looks at the campus map, which displays the user's current GPS location and the option to take the 21 Tree Tour.
+21 Tree Tour | A *User* views trees on map and is able to see their current location. In addition, they can click on specific trees.
 Read About Trees | A *User* reads detailed information (species, paragraph about, in honor of person, and pictures) about the specific tree clicked during the 21 Tree Tour.
 ---
 
