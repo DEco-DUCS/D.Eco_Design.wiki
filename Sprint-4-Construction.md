@@ -8,21 +8,21 @@
 ## Actor Details
 Actor | Description
 --- | ---
-User | A User is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
-Admin | An Admin is a person who can manage the database information.
+Drury User | A *Drury User* is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
+Admin | An *Admin* is a person who can manage the database information.
 ---
 
 ## Use Case Details
 Use Case | Description
 --- | ---
-View Map | A *User* views the a map of Drury's campus with tree annotation points.
+View Map | A *Drury User* views the a map of Drury's campus with tree annotation points.
 500 Trees | 500+ tree functionality
 21 Trees | 21 tree functionality
-View 500 Trees | A *User* can view the map with 500+ annotation points for all the trees.
-View 12 Trees | A *User* can view the map with 21 specific trees documented on Drury's campus.
-Take Single Tree Route | A *User* can take the closest route from the *User's* current location to the specific tree annotation.
-Take 21 Tree Tour | A *User* can take the shortest route to all 21 trees given the *User's* current location.
-View Tree Description | A *User* can view the description page from a given annotation point, seeing the common name, scientific name, description, and an image for the tree.
+View 500 Trees | A *Drury User* can view the map with 500+ annotation points for all the trees.
+View 12 Trees | A *Drury User* can view the map with 21 specific trees documented on Drury's campus.
+Take Single Tree Route | A *Drury User* can take the closest route from the *User's* current location to the specific tree annotation.
+Take 21 Tree Tour | A *Drury User* can take the shortest route to all 21 trees given the *User's* current location.
+View Tree Description | A *Drury User* can view the description page from a given annotation point, seeing the common name, scientific name, description, and an image for the tree.
 Manage Trees | An *Admin* can manipulate date in the database for the trees.
 Delete Tree | An *Admin* can all information for one tree.
 Edit Tree | An *Admin* can edit an field (common name, scientific name, description, image, 21 tree tour) for a given tree.
