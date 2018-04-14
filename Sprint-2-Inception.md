@@ -34,7 +34,7 @@ OpenStreetMap | none
 Java | Small Scale
 Swift | Tutorial
 HTML 5 | Small Scale
-Javascript | Tutorial
+PHP | Tutorial
 *Database Construction** | 
 MySQL | Small Scale
 ---
