@@ -31,7 +31,7 @@ MapKit | Small Scale
 Java | Small Scale
 Swift | Small Scale
 HTML 5 | Small Scale
-Javascript | Small Scale
+PHP | Small Scale
 *Database Construction** | 
 MySQL | Small Scale
 ---
