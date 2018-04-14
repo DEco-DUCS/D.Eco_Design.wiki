@@ -38,18 +38,18 @@ Add Image | An *Admin* can add an optional image to a a tree from the edit or ad
 **Technology** | **Experience Rating**
 --- | ---
 **Phone App technologies** | 
-IOS | Small Scale
-Android | Small Scale
+IOS | Moderate
+Android | Moderate
 **Map Technologies** | 
 Google Maps | Small Scale
 MapKit | Small Scale
 **Application & Web Development** | 
-Java | Small Scale
-Swift | Small Scale
+Java | Moderate
+Swift | Moderate
 HTML 5 | Small Scale
-Javascript | Small Scale
+PHP | Moderate
 *Database Construction** | 
-MySQL | Small Scale
+MySQL | Moderate
 ---
 
 ## Risk Analysis
