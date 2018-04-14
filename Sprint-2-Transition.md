@@ -1,6 +1,6 @@
 # Use Case Model
 ## Sprint 2 Requirements
-![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCaseOriginal.png)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCase2.png)
 
 ## Sprint 2 Completion
 ![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCase.png)
