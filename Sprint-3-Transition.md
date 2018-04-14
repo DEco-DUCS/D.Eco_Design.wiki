@@ -38,4 +38,4 @@
  
 
 ## Sprint 4 Use Case Diagram
-![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Inception/Sprint4UseCase.png)
+![Sprint 3 Use Case](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Inception/Sprint4UseCaseOrignial.png)
