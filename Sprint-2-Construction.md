@@ -2,7 +2,7 @@
 ----
 # Requirements
 ## Use Case Model
-![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Transition/Sprint2UseCase.png)
+![Use Case Model](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/Sprint2UseCase2Completion.png)
 ----
 ## Actor Details
 Actor | Description
