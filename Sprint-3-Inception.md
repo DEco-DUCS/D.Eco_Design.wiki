@@ -8,12 +8,23 @@
 Actor | Description
 --- | ---
 Drury User | A *Drury User* is a person who uses the app to explore Drury’s trees on campus.
+Admin | An *Admin* is a person who can manage (add, edit, delete) the building, grass, and tree information.
 ---
 
 ## Use Case Details
 Use Case | Description
 --- | ---
-
+View Map | A *Drury User* can view a map centered on Drury's location, showing the user's current location.
+500 Trees | A *Drury User* can view the 500+ tree annotation points on the View Map view.
+21 Trees | A *Drury User* can view the specific 21 trees on the View Map view.
+View 500 Trees | The functionality from the 500 Trees view that simply shows the 500 annotation points.
+View Tree Description | The functionality from the 500 Trees view that shows the description page for a given annotation point.
+Take 21 Tree Tour | The functionality from the 21 Tree view that allows the *Drury User* to have the shortest path to all 21 trees given the user's current location.
+View 21 Trees | The functionality from the 21 Tree view that simply shows the annotation points.
+Manage Trees | An *Admin* views the tree data from the database.
+Delete Tree | An *Admin* can delete all information from the database for a single tree.
+Edit Tree | An *Admin* can edit tree information, including the latitude, longitude, scientific name, common name,  description, or tree tour boolean.
+Add Tree | An *Admin* can add one tree, the information includes the latitude, longitude, scientific name, common name,  description, and tree tour boolean.
 ---
 ## Technology Plan
 **Technology** | **Experience Rating**
