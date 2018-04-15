@@ -7,7 +7,7 @@
 ## Actor Details
 Actor | Description
 --- | ---
-Drury User | A *Drury User* is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
+Drury User | A *Drury User* is a person who uses the app to explore Drury’s trees on campus.
 Admin | An *Admin* is a person who can manage (add, edit, delete) the building, grass, and tree information.
 ---
 
