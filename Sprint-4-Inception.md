@@ -7,7 +7,7 @@
 ## Actor Details
 Actor | Description
 --- | ---
-User | A User is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
+User | A User is a person who uses the app to explore Drury’s trees on campus.
 Admin | An Admin is a person who can manage the database information.
 ---
 ## Use Case Details
