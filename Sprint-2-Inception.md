@@ -56,21 +56,18 @@ Limited time to finish product | Manage time efficiently
 ## Effort Estimate 
 **Screen/Report** | **Complexity** | **Obj Points** | **Notes** 
 ------------------|----------------|----------------|-------------------
-Access Menu | 1 | 1 | Simple drop down with text tabs.
-Take 21 Tree Tour | 2 | 2 | Screen will be constructed by Drury's location and individual location from the data source.
+View Map | 1 | 1 | Google Maps / MapKit with current location for the User.
 **Subscreen** | | | 
-Read About Trees | 1 | 1 | Simple text with some images on screen.
-Search Tree Species | 2 | 2 | Simple search bar that accesses data source.
-View Specific Trees on Campus | 1 | 1 | Filter specified tree request from search bar, and access data source.
-**Subscreen** | | | 
-Manage Trees | 1 | 3 | Simple screen and access to the database.
-Screen Total | | 10 | Total object points for screen.
+View 500 Trees | 2 | 1 | Annotation points on map drawing latitude and longitude for each tree from database.
+View 21 Trees | 2 | 1 | Annotation points on map drawing latitude and longitude for each tree from database.
+Take 21 Tree Tour | 2 | 1 | Find shortest path through all trees given the user's current location.
+Screen Total | | 4 | Total object points for screen.
 **3GL Modules** | | | 
 Map Modules | 1@10 | 10 | Module requiring scripting against a map API (only for tree tour for current sprint).
 GPS Tour | 1@10 | 10 | Module to find individual location with GPS.
 Server Modules | 1@10 | 10 | Data server for all 4 Map Modules.
-3GL Total | | 40 | Total object points for 3GL Module.
-Total Object Points | | 50 | Total object points for the project.
+3GL Total | | 30 | Total object points for 3GL Module.
+Total Object Points | | 34 | Total object points for the project.
 ---
 
 ## Effort Estimate Assumptions
