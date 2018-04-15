@@ -7,7 +7,7 @@
 ## Actor Details
 Actor | Description
 --- | ---
-Drury User | A *Drury User* is a person who uses the app to explore Drury’s Trees on campus.
+Drury User | A *Drury User* is a person who uses the app to explore Drury’s trees on campus.
 ---
 
 ## Use Case Details
