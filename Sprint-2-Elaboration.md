@@ -7,14 +7,16 @@
 ## Actor Details
 Actor | Description
 --- | ---
-User | A User is a person who uses the app to explore Drury’s trees.
+Drury User | A *Drury User* is a person who uses the app to explore Drury’s buildings, grasses, and trees, and relocated pieces.
+Admin | An *Admin* is a person who can manage (add, edit, delete) the building, grass, and tree information.
 ---
 
 ## Use Case Details
 Use Case | Description
 --- | ---
-View Map | A *User* sees tree points displayed on the map that represent trees on campus.
-View Specific Trees | A *User* clicks on annotation tree points to read more details about a specific tree.
+View Map | A *Drury User* can view a map centered on Drury's location, showing the user's current location.
+View 500 Trees | The only functionality from the 500 Trees view functionality.
+Manage Trees | An *Admin* views the tree data from the database.
 ---
 ## Elaboration Class Diagram
 ![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint2/Elaboration/Sprint2ElaborationClassDiagram.png)
