@@ -83,8 +83,8 @@ Single Route | 0 | 0 | Route from current location to single selected tree
 Screen Total | | 16 | Total object points for screen.
 **3GL Modules** | | | 
 Server Modules | 2@10 | 20 | Amazon Web Services and MapKit/Google Maps
-3GL Total | | 10 | Total object points for 3GL Module.
-Total Object Points | | 26 | Total object points for the project.
+3GL Total | | 20 | Total object points for 3GL Module.
+Total Object Points | | 36 | Total object points for the project.
 ---
 
 ## Effort Estimate Assumptions
