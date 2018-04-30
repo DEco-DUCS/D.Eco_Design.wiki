@@ -23,7 +23,7 @@ Manage Trees | An *Admin* views the tree data from the database.
 ---
 # **Design**
 
-### Class Design Diagram CHANGE
+### Class Design Diagram
 ![Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint1/Construction/ConstructionClassDiagram.jpg)
 
 ### User Interface
