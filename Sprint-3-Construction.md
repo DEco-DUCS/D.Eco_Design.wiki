@@ -29,7 +29,7 @@ Add Tree | An *Admin* can add one tree, the information includes the latitude, l
 ---
 # **Design**
 
-### Class Design Diagram CHANGE
+### Class Design Diagram
 ![Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Construction/Sprint%203%20Construction%20Class%20Diagram.png)
 
 ### User Interface
