@@ -31,15 +31,15 @@ Add Image | An *Admin* can add an optional image to a a tree from the edit or ad
 ---
 
 ## Elaboration Class Diagram
-![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Elaboration/Sprint%203%20Class%20Diagram%20Elaboration.PNG)
-
-## Elaboration Architecture
 
 ### iOS
-![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Construction/Sprint4Architecture.png)
+![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint3/Elaboration/Sprint%203%20Class%20Diagram%20Elaboration.PNG)
 
 ### Andriod
 ![Elaboration Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Elaboration/Sprint4ElaborationClassDiagram.png)
+
+## Elaboration Architecture
+![Architecture](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Construction/Sprint4Architecture.png)
 
 ### Sprint 4 Acceptance Plan
 #### Functionality Tested
