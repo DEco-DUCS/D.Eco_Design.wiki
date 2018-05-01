@@ -32,7 +32,10 @@ Add Image | An *Admin* can add an optional image to a a tree from the edit or ad
 ---
 # **Design**
 
-### Class Design Diagram iOS
+### Class Design Diagram
+### iOS
+![Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Construction/Sprint4ClassDiagramIOS.png)
+### Andriod
 ![Class Diagram](https://github.com/DEco-DUCS/D.Eco_Design/blob/master/Sprint4/Construction/Sprint4ClassDiagramIOS.png)
 
 ### User Interface
